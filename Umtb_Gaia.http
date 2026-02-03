@@ -1,0 +1,6 @@
+@Umtb_Gaia_HostAddress = http://localhost:5220
+
+GET {{Umtb_Gaia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
